@@ -1,0 +1,149 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "name": "Market Admin",
+      "email": "admin@medmarket.com",
+      "password": "$2a$10$wS6GfO/C.CmqpIlyo9B6X.W5kE9YvF0pQy7Y.n6pZ9m.eW4n5z6r.",
+      "role": "ADMIN"
+    },
+    {
+      "id": "seller-1",
+      "name": "Global Med Solutions",
+      "email": "seller@medmarket.com",
+      "password": "$2a$10$wS6GfO/C.CmqpIlyo9B6X.W5kE9YvF0pQy7Y.n6pZ9m.eW4n5z6r.",
+      "role": "SELLER"
+    },
+    {
+      "id": "buyer-1",
+      "name": "City Hospital",
+      "email": "buyer@medmarket.com",
+      "password": "$2a$10$wS6GfO/C.CmqpIlyo9B6X.W5kE9YvF0pQy7Y.n6pZ9m.eW4n5z6r.",
+      "role": "BUYER"
+    },
+    {
+      "id": "570e856d-878f-4518-b0a4-fe926ff3b15e",
+      "name": "Vaibhav Devkar",
+      "email": "mrvaibhavdevkar2015@gmail.com",
+      "password": "$2b$10$YWJaQP7R2jrFajZun0IZbekjSaOuOfzJb4V69rbUxRDWzsmJSji/m",
+      "role": "SELLER"
+    },
+    {
+      "id": "a73643ef-ec6a-4e98-8792-e3fcd77007d4",
+      "name": "Vaibhav",
+      "email": "admin@aivenflow.com",
+      "password": "$2b$10$K0AGz/RkSvxke1anLrBfuudxGkRSV9mRFt6ZMBvB0QQy1I8QKZfDO",
+      "role": "SELLER"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "Imaging & Radiology"
+    },
+    {
+      "id": "cat-2",
+      "name": "Surgical Equipment"
+    },
+    {
+      "id": "cat-3",
+      "name": "Patient Monitoring"
+    },
+    {
+      "id": "cat-4",
+      "name": "Laboratory"
+    },
+    {
+      "id": "cat-5",
+      "name": "Dental"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "eq-1",
+      "title": "GE Discovery MRI System",
+      "description": "High-end resonance imaging system with all software options included. Recently decommissioned from a top-tier hospital.",
+      "price": 150000,
+      "location": "Boston, MA",
+      "condition": "USED",
+      "manufacturer": "GE Healthcare",
+      "modelNumber": "Discovery 750",
+      "status": "APPROVED",
+      "imageUrls": "[\"https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=800\"]",
+      "sellerId": "seller-1",
+      "categoryId": "cat-1",
+      "createdAt": "2026-04-20T10:00:00Z"
+    },
+    {
+      "id": "eq-2",
+      "title": "Philips HeartStart FR3 AED",
+      "description": "Professional grade AED in excellent condition. Recently calibrated and ready for immediate deployment.",
+      "price": 1200,
+      "location": "Chicago, IL",
+      "condition": "REFURBISHED",
+      "manufacturer": "Philips",
+      "modelNumber": "FR3",
+      "status": "APPROVED",
+      "imageUrls": "[\"https://images.unsplash.com/photo-1542884748-2b87b36c6b90?auto=format&fit=crop&q=80&w=800\"]",
+      "sellerId": "seller-1",
+      "categoryId": "cat-3",
+      "createdAt": "2026-04-21T14:30:00Z"
+    },
+    {
+      "id": "eq-3",
+      "title": "Olympus EVIS EXERA III Video System",
+      "description": "State-of-the-art endoscopy video system. Includes processor and light source.",
+      "price": 18500,
+      "location": "Houston, TX",
+      "condition": "NEW",
+      "manufacturer": "Olympus",
+      "modelNumber": "CV-190",
+      "status": "APPROVED",
+      "imageUrls": "[\"https://images.unsplash.com/photo-1579165466541-74e21cbdb33a?auto=format&fit=crop&q=80&w=800\"]",
+      "sellerId": "seller-1",
+      "categoryId": "cat-2",
+      "createdAt": "2026-04-22T09:15:00Z"
+    },
+    {
+      "id": "eq-4",
+      "title": "Zeiss OPMI Lumera 700 Surgical Microscope",
+      "description": "Ophthalmic surgical microscope offering superb visualization.",
+      "price": 45000,
+      "location": "San Diego, CA",
+      "condition": "USED",
+      "manufacturer": "Zeiss",
+      "modelNumber": "Lumera 700",
+      "status": "PENDING",
+      "imageUrls": "[\"https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&q=80&w=800\"]",
+      "sellerId": "seller-1",
+      "categoryId": "cat-2",
+      "createdAt": "2026-04-23T11:00:00Z"
+    },
+    {
+      "id": "90679f37-2634-4f75-b856-5e31650e7966",
+      "title": "hello",
+      "description": "Hello",
+      "price": 1,
+      "location": "Pune",
+      "condition": "NEW",
+      "manufacturer": "Aivenflow",
+      "modelNumber": "1234",
+      "status": "PENDING",
+      "imageUrls": "[]",
+      "sellerId": "a73643ef-ec6a-4e98-8792-e3fcd77007d4",
+      "categoryId": "",
+      "createdAt": "2026-04-23T02:56:51.331Z"
+    }
+  ],
+  "savedListings": [],
+  "serviceRequests": [
+    {
+      "id": "req-1",
+      "name": "Dr. Smith",
+      "contactNumber": "555-0123",
+      "equipmentType": "MRI",
+      "description": "Need urgent maintenance for GE MRI unit.",
+      "createdAt": "2026-04-22T16:00:00Z"
+    }
+  ]
+}
